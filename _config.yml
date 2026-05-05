@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+title                    : "Rafael Mancini Santos"
 title_separator          : "-"
 name                     : &name "Rafael Mancini Santos"
 description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -160,7 +160,7 @@ analytics:
     tracking_id          :
 
 
-# Reading Files
+      # Reading Files
 include:
   - .htaccess
   - _pages
